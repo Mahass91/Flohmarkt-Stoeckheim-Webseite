@@ -1,0 +1,216 @@
+// scss-docs-start import-stack
+// Configuration
+@import "../Bootstrap/functions";
+
+$primary: #aa0000ff;
+$font-family-base: 'Roboto', sans-serif;
+$spacer: 16px;
+
+@import "../Bootstrap/variables";
+@import "../Bootstrap/variables-dark";
+
+@import "../Bootstrap/maps";
+@import "../Bootstrap/mixins";
+@import "../Bootstrap/utilities";
+
+@import "../Bootstrap/bootstrap";
+
+// custom css Variables
+:root {
+  --hero-body-pd-small: 24px;
+  --hero-body-pd-medium: 144px 72px;
+  --hero-body-pd-large: 288px 144px;
+  --hero-body-pd-tablet: 48px 48px;
+  --section-pd-small: 48px 24px;
+  --section-pd-desktop: 48px;
+  --section-pd-medium: 144px 72px;
+  --section-pd-large: 288px 96px;
+}
+
+//Hero-Classes
+
+$hero-pd-sizes: (
+  "sm": var(--hero-body-pd-small),
+  "md": var(--hero-body-pd-medium),
+  "lg": var(--hero-body-pd-large),
+);
+.four-k-wrapper {
+  max-width: 2000px;
+  margin: auto;
+}
+
+.hero {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @each $size, $css-var in $hero-pd-sizes {
+    &.hero-#{$size} {
+      @if #{$size} == "sm" {
+        .hero-body {
+          padding: $css-var;
+        }
+      } @else {
+        .hero-body {
+          padding: $css-var;
+          @media screen and (max-width: 768px) {
+            padding: var(--hero-body-pd-tablet);
+          }
+        }
+      }
+    }
+  }
+  &.half-height {
+    min-height: 50vh;
+
+    .hero-body {
+      padding: 48px;
+      display: flex;
+      align-items: center;
+    }
+  }
+  &.full-height {
+    min-height: 100vh;
+
+    .hero-body {
+      padding: 48px;
+      align-items: center;
+      @media screen and (min-width: 768px) {
+        display: flex;
+      }
+    }
+  }
+}
+
+.hero-body {
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+
+// Section classes
+
+$section-pd-sizes: (
+  "sm": var(--section-pd-small),
+  "md": var(--section-pd-medium),
+  "lg": var(--section-pd-large),
+);
+
+@each $size, $css-var in $section-pd-sizes {
+  .section.section-#{$size} {
+    padding: var(--section-pd-desktop);
+    @media screen and (min-width: 992px) {
+      padding: $css-var;
+    }
+  }
+}
+
+.footer {
+  padding: 3rem 1.5rem 6rem;
+}
+
+
+
+// Specific Section Based Styles
+
+body {
+  background-color: #d0e7efff;
+}
+
+.bg-clouds-3 {
+  background-image: url('../img/illustrations/Cloud_3.webp'), url('../img/illustrations/Cloud_4.webp'), url('../img/illustrations/Cloud_2.webp');
+  background-position: 10% 80%, 90% 40%, 50% 10%;
+  background-size: max(75px, 10%), max(150px, 25%), max(100px, 15%);
+  background-repeat: no-repeat;
+}
+
+.bg-clouds-2 {
+    background-image: url('../img/illustrations/Cloud_1.webp'), url('../img/illustrations/Cloud_2.webp');
+  background-position: 85% 85%, 5% 10%;
+  background-size: max(150px, 25%), max(100px, 15%);
+  background-repeat: no-repeat;
+}
+.navbar.main {
+    -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px); 
+  background-color: hsla(100, 100%, 100%, 0.5);
+
+}
+
+.hero.full-height {
+  background-image: url("../img/backgrounds/cloud_hero_background.svg"), url('../img/illustrations/Cloud_1.webp'), url('../img/illustrations/Cloud_4.webp'), url('../img/illustrations/Cloud_5.webp');
+  background-size: 100% auto, max(125px, 20%), max(150px, 25%),  max(100px, 15%);
+  background-position: top, 10% 80%, 50% 50%, 95% 90%;
+  background-repeat: no-repeat;
+  .hero-body {
+    h1 {
+      word-wrap: break-word;
+      overflow-wrap:break-word;
+      -webkit-hyphens: auto;
+          -ms-hyphens: auto;
+              hyphens: auto;
+    }
+  }
+}
+
+.text-form-container {
+  background: url("../img/backgrounds/Fleamarket_mobile.webp");
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  @media screen and (min-width: 769px) {
+background: url("../img/backgrounds/Fleamarket_desktop.webp");
+background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100%;
+ }
+  @media screen and (min-width: 1344px) {
+background: url("../img/backgrounds/Fleamarket_fullhd.webp");
+background-size: 100%;
+background-repeat: no-repeat;
+  background-position: bottom center;
+ }
+}
+.form-card {
+
+  background-color: hsla(0, 0%, 100%, 0.8);
+  border-radius: 10px;
+}
+
+$nebenan-bg-color: #cae85d;
+$nebenan-hover-color: hsl(73, 65%, 55%);
+$nebenan-color: #201649;
+
+$whatsapp-bg-color: #25d366;
+$whatsapp-hover-color: hsl(142, 60%, 40%);
+
+.footer-linklist {
+  background-color: #73aa61ff;
+
+  .contact-list {
+    li {
+      display: block;
+      -ms-flex-line-pack: center;
+      align-content: center;
+      .nebenan {
+        background-color: $nebenan-bg-color;
+        color: $nebenan-color;
+        border-color: $nebenan-color;
+        &:hover {
+          background-color: $nebenan-hover-color;
+        }
+      }
+      .whatsapp {
+        background-color: $whatsapp-bg-color;
+        color: whitesmoke;
+        border-color: whitesmoke;
+        &:hover {
+          background-color: $whatsapp-hover-color;
+        }
+      }
+      img {
+        display: inline-block;
+      }
+    }
+  }
+}

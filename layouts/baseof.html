@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Locale }}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ .Title }}</title>
+  {{ partial "meta.html" . }} {{ partial "head-links.html" . }}
+  </head>
+  <body>
+    <header>partial "navigation.html" . </header>
+    {{ block "main" .}} {{ end}} {{ partial
+          "footer-linklist.html" .}} {{ partial
+    "scripts.html" . }}
+  </body>
+</html>

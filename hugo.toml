@@ -1,0 +1,70 @@
+baseURL = 'https://example.org/'
+locale = 'de-de'
+title = 'My New Hugo Project'
+# enableRobotsTXT = true
+
+[menu]
+
+[[menu.main]]
+identifier = "home"
+name = "Checkliste"
+url = "#checklist"
+weight = 1
+
+[[menu.main]]
+identifier = "faq"
+name = "Tipps"
+url = "#tipps"
+weight = 2
+
+[[menu.main]]
+identifier = "contact"
+name = "Anmeldung"
+url = "#form"
+weight = 3
+
+
+[params]
+favicon = "img/icons/Flohmarkt icon.ico"
+mybrandIcon = "/img/Flohmarkt Logo.webp"
+mybrandName = "Flohmarkt in Stöckheim"
+
+address = "Beispielstraße 11, 31231 Stadtname"
+telNumber = "012365489"
+email = "mymail@example.de"
+
+[[params.meta]]
+author = "Malte Haß"
+keyWords = [
+    "Garagenflohmarkt",
+    "Hofflohmarkt",
+    "Nachbarschaft",
+    "Stoeckheim",
+    "Braunschweig",
+    "Stöckheim",
+    "Verkaufen",
+    "Anmeldung",
+]
+description = "Die Webseite für den Nachbarschaftsflohmarkt in Stöckheim"
+
+
+[[params.hero]]
+enable = true
+title = "Straßen- und Garagenflohmarkt Stöckheim"
+subtitle = """Am <strong> 20.September </strong> ist es wieder soweit! Anwohner verkaufen in ihrem Vorgarten, in der Garage oder im Garten. Hier gibt es alle wichtigen Informationen, sowie die Anmeldung."""
+linkURL = "#"
+enableImg = true
+imgURL = "img/illustrations/Plane-with-price-tag.webp"
+imgAlt = ""
+enable_Carousel = false
+
+[[params.cards]]
+enable = true
+cardsTitle = "Hausordnung & Checkliste für unseren Hofflohmarkt"
+desktopColNumber = 3
+
+[taxonomies]
+category = "categories"
+tag = "tags"
+author = "authors"
+

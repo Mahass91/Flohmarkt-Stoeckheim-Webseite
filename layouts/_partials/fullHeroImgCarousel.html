@@ -1,0 +1,47 @@
+<section class="hero full-height">
+  {{ range .Site.Params.hero }}
+  <div class="hero-head"></div>
+  <div class="hero-body">
+    <div
+      class="d-lg-flex container"
+      style="flex-direction: row-reverse"
+    >
+      {{ if default true .enableImg }}
+      <div class="col-12 col-lg-6 offset-lg-1 align-content-center">
+        <figure >
+          <img src="{{ .imgURL }}" alt=" {{ .imgAlt }}" class="img-fluid"/>
+        </figure>
+      </div>
+      {{ else if default true .enable_Carousel }}
+      <div class="col-12 col-lg-5  offset-lg-1 mb-5">
+        <div class="swiper hero-carousel">
+          <div class="swiper-wrapper">
+            {{ range hugo.Data.hero_carousel }}
+            <div class="swiper-slide text-center p-3 ">
+              <img src=" {{ .img }}" alt=" {{ .alt }}" class="image mb-4" />
+              <p class="lead">{{ .text }}</p>
+            </div>
+
+            {{ end }}
+          </div>
+          <div class="hero-carousel-pagination py-2"></div>
+        </div>
+      </div>
+      {{ end }}
+
+      <div class="col-12 col-lg-5 align-content-center">
+        <div class="title-box">
+          <h1 class="text-primary fw-bold display-5 fw-bold">{{ .title }}</h1>
+          <p class="lead pt-3">{{.subtitle | safeHTML}}</p>
+      <!--    <a
+            href="{{ .linkURL }}"
+            role="button"
+            class="button is-link is-rounded"
+            >Klick mich</a
+          > -->
+        </div>
+      </div>
+    </div>
+  </div>
+  {{ end }}
+</section>

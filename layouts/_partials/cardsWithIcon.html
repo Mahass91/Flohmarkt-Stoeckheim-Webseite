@@ -1,0 +1,28 @@
+<section class="section section-md bg-clouds-2 " id="checklist">
+  <div class="container">
+    {{ range .Site.Params.cards }}
+
+    <h2 class=" text-primary pb-5 fw-bold">{{ .cardsTitle }}</h2>
+
+    <div class="grid">
+      {{ end }} {{ $cols := index .Site.Params.cards 0 "desktopColNumber" }} {{
+      range sort hugo.Data.cards "weight" }}
+      <div class="g-col-12 g-col-md-6 g-col-lg-{{ div 12 $cols }} card">
+        <div class="card-header align-items-center d-flex px-4">
+          <img
+            src=" {{ .icon }}"
+            alt=" {{ .altIcon }}"
+            width="32"
+            height="32"
+            class="me-2"
+          />
+          <h3 class="card-title h5 mb-0">{{ .title }}</h3>
+        </div>
+        <div class="card-body">
+          <p class="">{{ .content | safeHTML }}</p>
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>

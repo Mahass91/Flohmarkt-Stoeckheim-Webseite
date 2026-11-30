@@ -1,0 +1,73 @@
+<nav class="navbar main fixed-top navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      {{ if .Site.Params.mybrandIcon }}
+      <img
+        width="30"
+        height="24"
+        class="d-inline-block align-text-top"
+        src="{{ .Site.Params.mybrandIcon | relURL }}"
+        alt="Logo"
+      />
+      {{ end }} {{ .Site.Params.mybrandName }}</a
+    >
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div
+      class="collapse navbar-collapse justify-content-end"
+      id="navbarNavDropdown"
+    >
+      <ul class="navbar-nav">
+        {{ $menu := .Site.Menus.main }} {{ range $menu }} {{ if .HasChildren }}
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            {{ .Name }}
+          </a>
+          <ul class="dropdown-menu">
+            {{ range .Children }} {{ if in .Identifier "hasDivider"}}
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a
+                class="dropdown-item"
+                role="sub-menu-item"
+                href="{{ .URL | relLangURL }}"
+                >{{ .Name }}</a
+              >
+            </li>
+            {{else }}
+            <li>
+              <a
+                class="dropdown-item"
+                role="sub-menu-item"
+                href="{{ .URL | relLangURL }}"
+                >{{ .Name }}</a
+              >
+            </li>
+            {{ end }} {{ end }}
+          </ul>
+        </li>
+        {{ else }}
+        <li class="nav-item">
+          <a class="nav-link" role="menuitem" href="{{ .URL | relLangURL }}"
+            >{{ .Name }}</a
+          >
+        </li>
+        {{ end }} {{ end }}
+      </ul>
+    </div>
+  </div>
+</nav>

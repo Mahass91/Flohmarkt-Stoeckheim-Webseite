@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>My New Hugo Project</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on My New Hugo Project</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Apr 2025 09:45:19 +0200</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Anmeldung erfolgreich verschickt!</title>
+				<link>http://localhost:1313/anmeldung/</link>
+				<pubDate>Tue, 22 Apr 2025 09:45:19 +0200</pubDate>
+				<guid>http://localhost:1313/anmeldung/</guid>
+				<description>&lt;p&gt;Die Anmeldung war erfolgreich! Wie geht es nun weiter?&lt;/p&gt;&#xA;&lt;p&gt;Im Grunde ist jetzt alles erledigt. Die Daten werden dafür verwendet, eine Karte mit allen verfügbaren Ständen in Stöckheim zu erstellen. Damit wollen wir allen Besucherinnen und Besuchern eine gute Orientierung bieten. Nach Anmeldeschluss verschicken wir in den darauffolgenden Wochen an alle angemeldeten Stände eine E‑Mail mit dieser Karte als PDF. Wenn du möchtest, kannst du diese Übersichtskarte an deinem Stand auslegen, um den Besuchenden zu helfen, sich zurechtzufinden.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Bildergalerie</title>
+				<link>http://localhost:1313/bildergalerie/</link>
+				<pubDate>Tue, 22 Apr 2025 09:45:19 +0200</pubDate>
+				<guid>http://localhost:1313/bildergalerie/</guid>
+				<description>&lt;p&gt;Hier findet man alle Bilder, die auf unserer Webseite benutzt werden. Einige davon sind nur Teile von einem großen Bild und wurden vorher daraus extrahiert. Klicke auf ein Bild um auf die dazugehörige Webseite zu kommen.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

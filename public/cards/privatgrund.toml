@@ -1,0 +1,6 @@
+title = "Nur auf Privatgrund"
+icon = "img/icons/map_pointer.svg"
+altIcon = "Karte mit Pfeil"
+url =""
+weight = 1
+content = "Dein Verkaufsstand muss komplett auf deinem Grundstück (Hof, Garage, Garten) stehen. Gehwege, Parkstreifen und Straßen müssen für Fußgänger und Rettungskräfte komplett frei bleiben?"

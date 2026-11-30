@@ -1,0 +1,18 @@
+<!doctype html>
+  <html lang="{{ .Site.Language.Locale }}">
+    <head>
+ {{ partial "meta.html" . }} {{ partial "head-links.html" . }}
+    </head>
+    <body>
+      <div class="four-k-wrapper">
+        <header>{{ partial "navigation.html" . }}</header>
+        <main>
+          {{ partial "fullHeroImgCarousel.html" . }} {{ partial "cardsWithIcon.html" .}}
+          {{ partial "text-illustration.html" .}} {{ partial "info.html"}} {{ partial
+          "footer-linklist.html" .}} 
+        </main>
+      </div>
+    </body>
+    {{ partial "scripts.html" . }}
+  </html>
+

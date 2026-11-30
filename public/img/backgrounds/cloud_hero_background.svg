@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   viewBox="0 0 999.97984 122.81"
+   id="svg45"
+   sodipodi:docname="cloud_hero_background.svg"
+   width="999.97986"
+   height="122.81"
+   inkscape:version="1.4.3 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview45"
+     pagecolor="#0b201b"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.68371646"
+     inkscape:cx="283.74335"
+     inkscape:cy="35.10227"
+     inkscape:window-width="1920"
+     inkscape:window-height="1023"
+     inkscape:window-x="0"
+     inkscape:window-y="34"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g44" />
+  <defs
+     id="defs13">
+    <linearGradient
+       id="V_KƒOƒ_ƒf_ƒVƒ_ƒ_ƒXƒEƒHƒbƒ_5"
+       data-name="V‹KƒOƒ‰ƒf[ƒVƒ‡ƒ“ƒXƒEƒHƒbƒ` 5"
+       x1="421.41199"
+       y1="584.578"
+       x2="421.41199"
+       y2="0"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#f4f6fb"
+         id="stop1" />
+      <stop
+         offset=".029"
+         stop-color="#e7f2f9"
+         id="stop2" />
+      <stop
+         offset=".152"
+         stop-color="#b9e4f1"
+         id="stop3" />
+      <stop
+         offset=".279"
+         stop-color="#92d8eb"
+         id="stop4" />
+      <stop
+         offset=".409"
+         stop-color="#71cee6"
+         id="stop5" />
+      <stop
+         offset=".543"
+         stop-color="#58c6e2"
+         id="stop6" />
+      <stop
+         offset=".682"
+         stop-color="#47c1e0"
+         id="stop7" />
+      <stop
+         offset=".829"
+         stop-color="#3cbede"
+         id="stop8" />
+      <stop
+         offset="1"
+         stop-color="#39bdde"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       id="V_KƒOƒ_ƒf_ƒVƒ_ƒ_ƒXƒEƒHƒbƒ_3"
+       data-name="V‹KƒOƒ‰ƒf[ƒVƒ‡ƒ“ƒXƒEƒHƒbƒ` 3"
+       x1="421.41199"
+       y1="253.743"
+       x2="421.41199"
+       y2="0"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop10" />
+      <stop
+         offset=".188"
+         stop-color="#f2f9fd"
+         id="stop11" />
+      <stop
+         offset=".709"
+         stop-color="#d2ecfb"
+         id="stop12" />
+      <stop
+         offset="1"
+         stop-color="#c7e8fa"
+         id="stop13" />
+    </linearGradient>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath45">
+      <rect
+         style="opacity:0.75;fill:#ffffff;stroke-width:0.98032"
+         id="rect46"
+         width="807.35223"
+         height="198.18863"
+         x="17.551136"
+         y="133.53134"
+         ry="9.6102705" />
+    </clipPath>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.7.7, SVG Export Plug-In . SVG Version: 1.2.0 Build 194)  -->
+  <g
+     id="g45"
+     transform="matrix(1.2598108,0,0,1.0405534,-30.910718,-138.94649)"
+     clip-path="url(#clipPath45)">
+    <g
+       id="Clouds">
+      <g
+         id="g44"
+         transform="scale(1,0.81074393)">
+        <path
+           d="m 818.287,285.339 c -16.579,-3.52827 -31.219,-10.83658 -42.397,-20.69098 -5.366,18.86336 -26.566,32.95362 -51.921,32.95362 -22.835,0 -42.305,-11.42806 -49.871,-27.47835 -9.066,8.98508 -21.131,14.46795 -34.377,14.46795 -13.098,0 -25.038,-5.36349 -34.069,-14.17167 -9.926,16.88597 -32.432,28.67977 -58.624,28.67977 -19.554,0 -37.049,-6.57684 -48.797,-16.93263 -15.001,16.15448 -39.598,26.7002 -67.42,26.7002 -38.681,0 -71.155,-20.36322 -80.223,-47.8763 -9.808,16.69929 -26.994,27.78332 -46.572,27.78332 -16.035,0 -30.466,-7.43313 -40.556,-19.29313 -11.069,9.64711 -25.629,15.51525 -41.592,15.51525 -21.978,0 -41.302,-11.11441 -52.498,-27.92224 -7.778,9.83595 -19.309,16.07634 -32.188,16.07634 -9.229,0 -17.763,-3.20919 -24.724,-8.64213 -16.062,14.24112 -39.341,23.19799 -65.246,23.19799 -7.842,0 -15.441,-0.82591 -22.676,-2.36484 V 0 h 793.75 v 285.33791 z"
+           style="fill:#f9f9f9;stroke-width:1.04177"
+           id="path15" />
+        <path
+           d="m 818.287,0 v 262.9078 c -7.234,1.58025 -14.834,2.42832 -22.676,2.42832 -27.077,0 -51.286,-10.0487 -67.382,-25.84 -5.913,6.19059 -13.866,9.98852 -22.619,9.98852 -8.837,0 -16.857,-3.8726 -22.789,-10.16794 -11.488,20.40944 -34.763,34.38089 -61.627,34.38089 -21.9,0 -41.413,-9.28978 -54.106,-23.77609 -10.484,6.33657 -22.492,9.93614 -35.254,9.93614 -12.377,0 -24.036,-3.40454 -34.294,-9.39119 -13.325,21.66984 -41.315,36.59858 -73.7,36.59858 -30.296,0 -56.736,-13.07323 -70.932,-32.5031 -12.065,13.52346 -32.968,22.47334 -56.751,22.47334 -34.836,0 -63.512,-19.18915 -67.24,-43.85344 -7.585,6.93948 -17.291,11.1074 -27.872,11.1074 -11.97,0 -22.815,-5.33806 -30.743,-13.98594 -6.06,18.56508 -26.793,32.24456 -51.447,32.24456 -21.16,0 -39.436,-10.07434 -48.024,-24.66763 -11.565,12.02902 -27.713,20.9633 -46.294,25.02424 V 0 h 793.749 z"
+           style="fill:#ffffff;stroke-width:1.05566"
+           id="path16" />
+      </g>
+    </g>
+  </g>
+</svg>

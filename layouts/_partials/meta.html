@@ -1,0 +1,9 @@
+
+  <meta charset="utf-8" />
+  <title>{{ .Site.Title }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {{ range .Site.Params.meta }} <meta name="keywords" content="{{ delimit (uniq
+  .keyWords) ", " }} " />
+  <meta name="description" content="{{ .description }}" />
+  {{ end }}
+

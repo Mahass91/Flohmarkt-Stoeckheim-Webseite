@@ -1,0 +1,6 @@
+title = "Essen & Trinken"
+icon = "img/icons/pot-of-food.svg"
+altIcon = "Kochtopf"
+url =""
+weight = 5
+content = "Der Verkauf von zubereiteten Speisen und Getränken ist rechtlich schwierig. Bitte verzichte darauf oder biete es nur im kleinsten, privaten Rahmen (ohne feste Preise) an."

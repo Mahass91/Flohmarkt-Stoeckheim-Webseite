@@ -5,18 +5,20 @@
 
     <body >
       <header>{{ partial "navigation.html" . }}</header>
-      <main class="section bg-clouds-3">
+      <main class="section section-md bg-clouds-3">
         {{ partial "banner.html" .}}
-        <div class="container content">
-  <div class="columns is-justify-content-center is-vcentered">
-    <div class="column is-three-fiths subtitle">{{ .Content }}</div>
-    <div class="column is-two-fiths">
+        <div class="container">
+  <div class="d-flex flex-wrap flex-row-reverse">
+        <div class="col-7 col-md-6 align-content-center">
       {{ if .Params.imgSrc }}
-<figure class="page-with-pic-fig block">
-    <img src="{{ .Params.imgSrc }}" alt="{{ .Params.imgAlt }}">
+<figure class="mx-auto p-5">
+    <img src="{{ .Params.imgSrc }}" alt="{{ .Params.imgAlt }}" class="img-fluid">
 </figure>
-{{ end }}
+
     </div>
+    <div class="col-12 col-md-6 align-content-center">{{ .Content }}</div>
+
+    {{ end }}
   </div>  
 
 

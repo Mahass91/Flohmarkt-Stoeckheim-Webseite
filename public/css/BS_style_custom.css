@@ -12296,7 +12296,7 @@ textarea.form-control-lg {
   --hero-body-pd-large: 288px 144px;
   --hero-body-pd-tablet: 48px 48px;
   --section-pd-small: 48px 24px;
-  --section-pd-desktop: 48px;
+  --section-pd-desktop: 48px 24px;
   --section-pd-medium: 144px 72px;
   --section-pd-large: 288px 96px;
 }

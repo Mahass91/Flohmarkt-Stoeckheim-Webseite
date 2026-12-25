@@ -31,18 +31,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-    	<meta name="generator" content="Hugo 0.169.0">
+    	<meta name="generator" content="Hugo 0.170.1">
 </head>
     <body>
       <div class="four-k-wrapper">
         <header><nav class="navbar main fixed-top navbar-expand-lg ">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">
+    <a class="navbar-brand" href="#" style="font-size: 1rem; vertical-align: middle;">
       
       <img
         width="30"
         height="24"
-        class="d-inline-block align-text-top"
+        class="d-inline-block"
         src="/img/Flohmarkt%20Logo.webp"
         alt="Logo"
       />
@@ -117,7 +117,7 @@
   
 </section>
  <section class="section section-md bg-clouds-2 " id="checklist">
-  <div class="container">
+  <div class="container-lg">
     
 
     <h2 class=" text-primary pb-5 fw-bold">Hausordnung &amp; Checkliste für unseren Hofflohmarkt</h2>
@@ -241,7 +241,7 @@
 </section>
 
           <section class="section section-sm bg-clouds-3" id="tipps">
-    <div class="container">
+    <div class="container-lg">
         <div class="row align-content-center">
             <div class="col-12 col-md-8">
                 <h2 CLASS="text-primary pb-5 fw-bold">Tipps zur Durchführung</h2>
@@ -261,32 +261,80 @@ Frag beim Bäcker, Kiosk, Friseur oder im Supermarkt am „Schwarzen Brett“ us
                 <p class ="pb-4"> Bitte achte darauf, dass Pavillons oder Schirme bei Wind sicher befestigt sind, um keine Passanten oder Nachbargrundstücke zu gefährden. 
                     Sorg für einen klaren Gehweg ins Grundstück, vermeide Stolperfallen und markiere nasse/steilere Stellen. </p>
             </div>
-            <div class="col-12 col-md-4"><img src="img/illustrations/Balloons.webp" alt=" drei Balloons" class="img-fluid"></div>
+            <div class="d-none d-md-block col-md-4"><img src="img/illustrations/Balloons.webp" alt=" drei Balloons" class="img-fluid"></div>
         </div>
     </div>
-</section> <section class=" text-form-container" id="form">
-    <div class="container">
-        <div class="hero hero-lg">
-<div class="hero-body content"> 
-                    <div class="columns is-justify-content-center">
-                    <div class="column is-8 form-card p-4">
-<h2 class="text-primary fw-bold">Wo ist das Anmeldeformular?</h2>
-    <p>Der Anmeldungszeitraum ist inzwischen beendet. Aktuell werden eine Karte und eine Tabelle mit den Standpositionen sowie den angebotenen Waren erstellt. Alle rechtzeitig angemeldeten Stände werden darin berücksichtigt und aufgeführt.
-
-Wer spontan noch mitmachen möchte, ist trotzdem herzlich willkommen! Spontane Stände können jedoch nicht mehr in die Karte und Tabelle aufgenommen werden – dafür war der Anmeldungszeitraum vorgesehen.
-
-
- </p>
-                    </div>
-                </div>
+</section> <section class="section section-md text-form-container" id="form">
+    <div class="container-lg">
+        <h2 class="text-primary pb-5 fw-bold">Wetter-Regelung & Rechtliches</h2>
+        <div class="d-flex gap-3 justify-content-evenly flex-wrap">
+            <div class="col-12 col-lg-5">
+                <h3 class="fw-semibold pb-3">Findet bei jedem Wetter statt</h3> 
+                <p>Der Stadtteilflohmarkt wird bei jedem Wetter durchgeführt. 
+                    Es gibt keinen Ausweichtermin und keine Verschiebung bei Regen oder Sturm. 
+                    Jeder Teilnehmer ist selbst dafür verantwortlich, seinen Stand bei Bedarf wetterfest zu machen (z. B. durch Pavillons, Abdeckfolien oder Sonnenschirme). 
+                    Nur bei offiziellen Unwetterwarnungen des Deutschen Wetterdienstes (Gefahr für Leib und Leben) wird die Bewerbung der Aktion eingestellt. 
+                    Auch in diesem Fall erfolgt keine automatische Terminverschiebung.
+</p>
             </div>
-</div>
-        
+            <div class="col-12 col-lg-5"><h3 class="fw-semibold pb-3">Haftungsausschluss</h3> <p> Dies ist eine private Nachbarschaftsinitiative. 
+                Ich trete lediglich als Initiator/Koordinator auf (z. B. für die Erstellung der Standortliste oder Werbung).Ich bin kein gewerblicher Veranstalter.  Die Teilnahme erfolgt auf eigene Gefahr. 
+                Jeder Teilnehmer ist für seinen eigenen Stand, die Einhaltung der geltenden Regeln (Privatgrund, Neuwarenverbot, Brandschutz) und die Sicherheit auf seinem Grundstücksteil selbst verantwortlich.</p></div>
+            <div class="col-12 col-lg-8">
+             
+              <form class="form-card p-4" action="https://api.form-data.com/f/Md6bcArY5xDnDx" method="post">
+    <div class="mb-3">
+        <label class="form-label" for="fullname">Vorname & Nachname:</label>
+        <input class="form-control" type="text" id="fullname" name="fullname"
+               placeholder="Namen einfügen" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label" for="email">Email-Adresse:</label>
+        <input class="form-control" type="email" id="email" name="email"
+               placeholder="Email-Adresse einfügen" required>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col">
+            <label class="form-label" for="street">Straße:</label>
+            <input class="form-control" type="text" id="street" name="street"
+                   placeholder="Straßennamen eingeben" required>
         </div>
-    </section> <footer class="footer footer-linklist">
-    <div class="container">
+
+        <div class="col">
+            <label class="form-label" for="number">Hausnummer:</label>
+            <input class="form-control" type="text" id="number" name="number"
+                   placeholder="Hausnummer eingeben" required>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label" for="offer">Was ich verkaufe:</label>
+        <textarea class="form-control" id="offer" name="offer" rows="6"
+                  placeholder="Was bietest du grob an? Z.B. Kinderkleidung, Elektronik, Bücher etc."
+                  required></textarea>
+    </div>
+
+    <div class="form-check mb-4">
+        <input class="form-check-input" type="checkbox" id="consent" required>
+        <label class="form-check-label" for="consent">
+            Ich stimme zu, dass meine Adresse im Rahmen des Stadtteilflohmarkts auf der Teilnehmerliste und auf dem gedruckten/online Flyer mit Karte veröffentlicht werden. Ich kann diese Einwilligung jederzeit per E-Mail an
+            <a href="mailto:flohmarkt-stoeckheim@mail.de">flohmarkt-stoeckheim@mail.de</a>
+            widerrufen.
+        </label>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Absenden</button>
+</form>
+                
+            </div></div>
+        </div>
+    </div>
+</section> <footer class="footer footer-linklist">
+    <div class="container-lg">
         <div class="row content">
-            <div class="col-4">
+            <div class="col-12 col-md-4 pb-3">
                 <h3 class=""> So erreichen Sie uns:</h3>
                 <ul class="contact-list">
                     <li class="mb-1"><a href="mailto:flohmarkt-stoeckheim@mail.de" class="btn btn-primary"><img src="/img/icons/mail.svg" alt="Email Logo" class="img-fluid" width="32" height="32"> Email</a></li>
@@ -294,7 +342,7 @@ Wer spontan noch mitmachen möchte, ist trotzdem herzlich willkommen! Spontane S
                     <li class="mb-1"><a href="https://nebenan.de" class="btn nebenan"><img src="/img/icons/nebenan.svg" alt="Nebenan Logo" class="img-fluid" width="32" height="32"> Nebenan.de</a></li>
                 </ul>
             </div>
-            <div class="col-4">
+            <div class="col-12 col-md-4 pb-3">
                 <h3 class="">Downloads:</h3>
                 <ul>
                     <li class="mb-1"><a href="/documents/DSGVO.pdf" target="_blank" download rel="noopener noreferrer">Datenschutzerklärung (als PDF-Datei)</a></li>
@@ -303,7 +351,7 @@ Wer spontan noch mitmachen möchte, ist trotzdem herzlich willkommen! Spontane S
                 </ul>
 
             </div>
-            <div class="col-4">
+            <div class="col-12 col-md-4 pb-3">
                 <h3 class=" is-spaced">Fanden Sie einige Bilder super?</h3>
                 <p class="">Über diesen <a href=" /bildergalerie ">Link</a> findet man alle Bilder, die auf dieser Webseite benutzt wurden und die dazugehörigen Verweise, wo man sie findet.
                     <br>
